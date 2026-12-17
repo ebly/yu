@@ -1,0 +1,87 @@
+:root {
+  --el-color-primary: #2f6bff;
+  --el-color-primary-light-3: #5a8bff;
+  --el-color-primary-light-5: #84a8ff;
+  --el-color-primary-light-7: #b3c8ff;
+  --el-color-primary-light-8: #ccd9ff;
+  --el-color-primary-light-9: #eaf0ff;
+  --el-color-primary-dark-2: #2256d9;
+  --app-bg: #f4f6fa;
+  --app-card: #ffffff;
+  --app-text: #1f2937;
+  --app-text-2: #6b7280;
+  --app-border: #e8ecf3;
+  --app-radius: 12px;
+  --app-header-h: 56px;
+}
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--app-text);
+  background: var(--app-bg);
+  -webkit-font-smoothing: antialiased;
+  font-size: 14px;
+}
+a { color: inherit; text-decoration: none; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #cfd6e2; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* 通用页面卡片 */
+.pc-card {
+  background: var(--app-card);
+  border-radius: var(--app-radius);
+  padding: 16px 18px;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.03), 0 1px 6px rgba(17, 24, 39, 0.03);
+}
+.pc-card + .pc-card { margin-top: 14px; }
+.pc-title { font-size: 15px; font-weight: 600; margin: 0 0 12px; display: flex; align-items: center; gap: 8px; }
+.pc-title .bar { width: 3px; height: 14px; background: var(--el-color-primary); border-radius: 2px; }
+.pc-page { display: flex; flex-direction: column; gap: 14px; }
+.pc-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.pc-toolbar .spacer { flex: 1; }
+.pc-search { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.pc-search .el-input, .pc-search .el-select { width: 220px; }
+.muted { color: var(--app-text-2); font-size: 13px; }
+.mt8 { margin-top: 8px; } .mt12 { margin-top: 12px; } .mt16 { margin-top: 16px; }
+.mb12 { margin-bottom: 12px; }
+.flex { display: flex; align-items: center; gap: 10px; }
+.flex-between { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.grow { flex: 1; }
+.ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ellipsis-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* 表格样式微调 */
+.el-table { --el-table-header-bg-color: #f3f7ff; --el-table-header-text-color: #4b5563; --el-table-border-color: #eef1f6; border-radius: 8px; }
+.el-table th.el-table__cell { font-weight: 600; }
+.el-pagination { justify-content: flex-end; margin-top: 14px; }
+.el-dialog { border-radius: 12px; }
+.el-dialog__header { margin-right: 0; }
+.el-form-item__label { color: #4b5563; }
+
+/* 搜索表单行 */
+.filter-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.filter-row .el-form-item { margin-bottom: 0; margin-right: 0; }
+.tab-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* 图片占位 */
+.thumb-box {
+  width: 56px; height: 56px; border-radius: 8px; overflow: hidden; flex: none;
+  background: linear-gradient(135deg, #e8efff, #f4f0ff); display: flex; align-items: center; justify-content: center;
+  color: #7c93c8; font-size: 18px; border: 1px solid #e6ebf5;
+}
+.thumb-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb-sm { width: 44px; height: 44px; }
+
+/* 价格 / 金额 */
+.price { color: #e4393c; font-weight: 600; }
+.price::before { content: "¥"; font-size: 12px; margin-right: 1px; }
+.text-success { color: #16a34a; } .text-warning { color: #d97706; } .text-danger { color: #dc2626; } .text-primary { color: var(--el-color-primary); }
+.text-xs { font-size: 12px; }
+.nowrap { white-space: nowrap; }
+.link-btn { color: var(--el-color-primary); cursor: pointer; }
+.link-btn.danger { color: #dc2626; }
+.card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; background: #22c55e; }
+.dot.gray { background: #9ca3af; } .dot.red { background: #ef4444; }
